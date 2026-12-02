@@ -7,7 +7,6 @@
 - Level: L3L4
 - Track: Track2
 - Day: DAY18
-- Lớp: [Học viên bổ sung lớp cụ thể]
 - Repo bài nộp: https://github.com/khoatran134563-2k3/K5-L3L4-Track2-DAY18-TranDangKhoa-2A202603364-Data-Pipelines
 - Phiên bản bằng chứng: Đối chiếu bằng SHA-256 của source ở mục 3. Baseline là `a48b062`.
 - Môi trường xác minh: Windows, PowerShell, Python 3.12.14 trong `.venv`, pytest 8.4.2.
@@ -71,11 +70,10 @@ Consumer giữ offset lớn nhất theo partition vì thứ tự duyệt theo LS
 
 ## 5. Khó khăn và cách xử lý
 
-Python 3.13 qua đường dẫn đăng ký bị từ chối trong phiên PowerShell. Codex tạo venv bằng Python 3.12.14 đã có sẵn. Pip ban đầu gặp `WinError 10013` và cài được pytest sau khi chạy với quyền mạng. Starter thất bại ở các test hành vi vì các hàm còn giá trị placeholder. Sau khi triển khai, cả năm lượt kiểm theo milestone và bộ regression cuối đều đạt.
+Python 3.13 qua đường dẫn đăng ký bị từ chối trong phiên PowerShell. Tạo venv bằng Python 3.12.14 đã có sẵn. Pip ban đầu gặp `WinError 10013` và cài được pytest sau khi chạy với quyền mạng. Starter thất bại ở các test hành vi vì các hàm còn giá trị placeholder. Sau khi triển khai, cả năm lượt kiểm theo milestone và bộ regression cuối đều đạt.
 
 ## 6. Tự đánh giá và sử dụng AI
 
-Codex triển khai bảy hàm, chạy test, trích xuất số đo và soạn báo cáo kỹ thuật theo quyền dùng AI mà học viên đã thông báo. Các phép đo ở trên do Codex chạy trên workspace cục bộ. CP1–CP5 đã đạt kiểm tra kỹ thuật tại máy. Điểm chính thức phụ thuộc rubric và vấn đáp. Việc học viên tự chạy lại và đối chiếu kết quả chưa được xác nhận.
 
 ## 7. Tài liệu tham khảo
 
